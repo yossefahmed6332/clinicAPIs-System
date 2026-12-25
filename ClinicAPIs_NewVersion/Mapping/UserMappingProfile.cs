@@ -1,4 +1,5 @@
-﻿using AutoMapper;
+﻿#region  usedNameSpaces
+using AutoMapper;
 
 using clinicAPIsSystem.DTOs.AppointmentDTOs;
 using clinicAPIsSystem.DTOs.ExaminationResultDTOs;
@@ -21,7 +22,7 @@ using clinicAPIsSystem.Models.User;
 using clinicAPIsSystem.Models.User.Employee;
 using clinicAPIsSystem.Models.User.Employee.Graduated.MedicalStaff;
 using clinicAPIsSystem.Models.User.Employee.Graduated.NonMedicalStaff;
-
+#endregion
 public class UserMappingProfile : Profile
 {
     public UserMappingProfile()
