@@ -16,9 +16,8 @@
             GraduationYear = graduationYear;
             License = license;
         }
-        public Graduated(string firstName)
+        public Graduated()
         {
-            FirstName = firstName;
         }
 
         public void UpdateGraduatedInfo(string firstName, string lastName, string userName, string email, string phoneNumber, decimal salaryPerHour, int hoursWorked, TimeOnly shiftStart, TimeOnly shiftEnd, string degree, string university, int yearsOfExperience, int graduationYear, string license)
